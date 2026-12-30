@@ -17,7 +17,7 @@
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=JongMii&custom_title=JongMii%27s%20GitHub%20Stats&show_icons=true&title_color=c792ea&text_color=a9b1d6&icon_color=79dafa&bg_color=282c3c&border_color=e0e0e0&ring_color=c792ea"
+    src="https://github-stats-extended.vercel.app/api?username=JongMii&custom_title=JongMii%27s%20GitHub%20Stats&show_icons=true&title_color=c792ea&text_color=a9b1d6&icon_color=79dafa&bg_color=282c3c&border_color=e0e0e0&ring_color=c792ea"
     alt="JongMii's GitHub Stats"
   />
 </p>
